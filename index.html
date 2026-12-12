@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>المقاصد عند الإمام الشاطبي</title>
-<meta name="description" content="Al-Maqasid according to Imam al-Shatibi — read the book in Arabic or English.">
+<meta name="description" content="Al-Maqasid according to Imam al-Shatibi — read the book in Arabic, English and twelve other languages.">
 <script>
   (function () {
     var s = {};
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7357528702">
+<link rel="stylesheet" href="assets/style.css?v=e67d849fd3">
 <script data-goatcounter="https://bahith.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -39,7 +39,7 @@
   <header class="hero">
     <h1>المقاصد عند الإمام الشاطبي</h1>
     <p class="subtitle">دراسة أصولية فقهية</p>
-    <p class="en-title" lang="en" dir="ltr">Al-Maqasid according to Imam al-Shatibi<br>A Study in Usul and Fiqh</p>
+    <p id="title-translation" class="en-title" lang="en" dir="ltr">Al-Maqasid according to Imam al-Shatibi<br>A Study in Usul and Fiqh</p>
     <div class="ornament" aria-hidden="true">❁ ❁ ❁</div>
   </header>
 
@@ -80,7 +80,7 @@
       <p>محمود عبد الهادي فاعور. صدرت الطبعة الأولى سنة 1427هـ - 2006م عن بسيوني للطباعة في صيدا، لبنان.</p>
     </div>
 
-    <div class="card" lang="en" dir="ltr">
+    <div id="about-translation" class="card" lang="en" dir="ltr">
       <h2>About the book</h2>
       <p>This book examines the theory of the higher objectives of Islamic law (<em>maqasid al-shari‘a</em>) as set out by Imam Abu Ishaq al-Shatibi (d. 790 AH / 1388 CE), the Andalusian jurist of Granada whose <em>al-Muwafaqat</em> established the maqasid as a discipline in its own right.</p>
       <p>The author studies how the rulings of the Shari‘a are grounded in securing human welfare in this life and the next, the place of the maqasid within the principles of jurisprudence (<em>usul al-fiqh</em>), and their bearing on legal reasoning and applied law.</p>
@@ -92,7 +92,7 @@
 
   <aside class="disclaimer">
     <p lang="ar" dir="rtl">الترجمات مُعدّة آلياً بواسطة OpenAI، وقد تحتوي على أخطاء؛ والنص العربي هو المرجع.</p>
-    <p lang="en" dir="ltr">The translations were produced by OpenAI and may contain errors. The original Arabic text is authoritative.</p>
+    <p id="disclaimer-translation" lang="en" dir="ltr">The translations were produced by OpenAI and may contain errors. The original Arabic text is authoritative.</p>
   </aside>
 
   <footer class="downloads">
@@ -128,12 +128,37 @@
   </footer>
 </div>
 
-<script src="assets/book.js?v=7357528702"></script>
-<script src="assets/common.js?v=7357528702"></script>
+<script src="assets/book.js?v=e67d849fd3"></script>
+<script src="assets/common.js?v=e67d849fd3"></script>
 <script>
   Site.bindThemeToggle(document.getElementById('theme-toggle'));
 
   const saved = Site.load();
+
+  // The home page's English half in the language chosen (BOOK.home, from book.json): its title, about texts,
+  // note on the translations and "Continue reading".
+  const home = (window.BOOK && BOOK.home) || {};
+  const setLang = (element, code) => { element.lang = code; element.dir = home[code].dir; };
+  function showHome(code) {
+    const text = home[code];
+    if (!text) return;
+    const title = document.getElementById('title-translation');
+    title.textContent = text.title;
+    if (text.subtitle) {
+      title.append(document.createElement('br'), text.subtitle);
+    }
+    setLang(title, code);
+    const about = document.getElementById('about-translation');
+    about.innerHTML = `<h2></h2>${text.aboutBook}<h3></h3>${text.aboutAuthor}`;
+    about.querySelector('h2').textContent = text.labels.aboutBook;
+    about.querySelector('h3').textContent = text.labels.aboutAuthor;
+    setLang(about, code);
+    const disclaimer = document.getElementById('disclaimer-translation');
+    if (disclaimer) {
+      disclaimer.textContent = text.labels.disclaimer;
+      setLang(disclaimer, code);
+    }
+  }
 
   // The language menu: the reader's last translation, else the browser's language, else what the page chose.
   const readLang = document.getElementById('read-lang');
@@ -148,6 +173,7 @@
       readLink.lang = option.value;
       readLink.dir = option.dir;
       readLink.textContent = option.dataset.label;
+      showHome(option.value);
     };
     if (pick) readLang.value = pick;
     show();
@@ -159,9 +185,11 @@
     link.href = `reader.html#${saved.lang}/${saved.page}`;
     link.lang = isAr ? 'ar' : 'en';
     link.dir = isAr ? 'rtl' : 'ltr';
+    const label = home[saved.lang] && home[saved.lang].labels.continue;
     link.textContent = isAr
       ? `متابعة القراءة من صفحة ${saved.page}`
-      : `Continue reading from page ${saved.page}`;
+      : (label ? label.replace('{page}', saved.page) : `Continue reading from page ${saved.page}`);
+    if (!isAr && home[saved.lang]) setLang(link, saved.lang);
     document.getElementById('continue').hidden = false;
   }
 </script>

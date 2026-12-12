@@ -5,19 +5,19 @@ window.BOOK = {
   "title": {
     "ar": "المقاصد عند الإمام الشاطبي",
     "en": "Al-Maqasid according to Imam al-Shatibi",
-    "fr": "Al-Maqasid according to Imam al-Shatibi",
-    "es": "Al-Maqasid according to Imam al-Shatibi",
-    "ur": "Al-Maqasid according to Imam al-Shatibi",
-    "tr": "Al-Maqasid according to Imam al-Shatibi",
-    "sw": "Al-Maqasid according to Imam al-Shatibi",
-    "id": "Al-Maqasid according to Imam al-Shatibi",
-    "ja": "Al-Maqasid according to Imam al-Shatibi",
-    "zh": "Al-Maqasid according to Imam al-Shatibi",
-    "ru": "Al-Maqasid according to Imam al-Shatibi",
-    "bn": "Al-Maqasid according to Imam al-Shatibi",
-    "pt": "Al-Maqasid according to Imam al-Shatibi",
-    "hi": "Al-Maqasid according to Imam al-Shatibi",
-    "de": "Al-Maqasid according to Imam al-Shatibi"
+    "fr": "Les finalités chez l’imam al-Shatibi",
+    "es": "Los fines según el imán al-Shatibi",
+    "ur": "امام شاطبی کے ہاں مقاصد",
+    "tr": "İmam Şâtıbî Nezdinde Makāsıd",
+    "sw": "Maqasidi kwa Imam Shatibi",
+    "id": "Maqashid Menurut Imam Asy-Syathibi",
+    "ja": "イマーム・シャーティビーにおける諸目的",
+    "zh": "伊玛目沙推比的宗旨论",
+    "ru": "Цели у имама аш-Шатиби",
+    "bn": "ইমাম শাতিবীর নিকট মাকাসিদ",
+    "pt": "Os objetivos na perspectiva do imame al-Shatibi",
+    "hi": "इमाम शातिबी के यहाँ मक़ासिद",
+    "de": "Die Ziele bei Imam al-Shatibi"
   },
   "languages": [
     {
@@ -96,6 +96,190 @@ window.BOOK = {
       "dir": "ltr"
     }
   ],
+  "home": {
+    "en": {
+      "dir": "ltr",
+      "title": "Al-Maqasid according to Imam al-Shatibi",
+      "subtitle": "A Study in Usul and Fiqh",
+      "aboutBook": "<p>This book examines the theory of the higher objectives of Islamic law (<em>maqasid al-shari‘a</em>) as set out by Imam Abu Ishaq al-Shatibi (d. 790 AH / 1388 CE), the Andalusian jurist of Granada whose <em>al-Muwafaqat</em> established the maqasid as a discipline in its own right.</p>\n<p>The author studies how the rulings of the Shari‘a are grounded in securing human welfare in this life and the next, the place of the maqasid within the principles of jurisprudence (<em>usul al-fiqh</em>), and their bearing on legal reasoning and applied law.</p>\n<p>Minor edits have been made to the original Arabic text.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. First edition published in 1427 AH / 2006 CE by Basyouni Printing, Sidon, Lebanon.</p>",
+      "labels": {
+        "aboutBook": "About the book",
+        "aboutAuthor": "About the author",
+        "disclaimer": "The translations were produced by OpenAI and may contain errors. The original Arabic text is authoritative.",
+        "continue": "Continue reading from page {page}"
+      }
+    },
+    "fr": {
+      "dir": "ltr",
+      "title": "Les finalités chez l’imam al-Shatibi",
+      "subtitle": "Étude de fondements du droit et de jurisprudence",
+      "aboutBook": "<p>Ce livre étudie la théorie des finalités de la Loi islamique (<em>maqasid al-shari‘a</em>) chez l’imam Abu Ishaq al-Shatibi (m. 790 H / 1388), le juriste andalou de Grenade dont <em>al-Muwafaqat</em> a fait des finalités une discipline à part entière.</p>\n<p>L’auteur examine comment les statuts de la charia reposent sur la préservation des intérêts des êtres humains, ici-bas et dans l’au-delà, la place des finalités dans les fondements du droit (<em>usul al-fiqh</em>), et leur incidence sur le raisonnement juridique et le droit appliqué.</p>\n<p>Le texte arabe original a fait l’objet de légères corrections.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Première édition publiée en 1427 H / 2006 par l’imprimerie Basyouni, Saïda, Liban.</p>",
+      "labels": {
+        "aboutBook": "À propos du livre",
+        "aboutAuthor": "À propos de l’auteur",
+        "disclaimer": "Les traductions ont été produites par OpenAI et peuvent contenir des erreurs. Le texte arabe original fait foi.",
+        "continue": "Reprendre la lecture à la page {page}"
+      }
+    },
+    "es": {
+      "dir": "ltr",
+      "title": "Los fines según el imán al-Shatibi",
+      "subtitle": "Un estudio de fundamentos del derecho y jurisprudencia",
+      "aboutBook": "<p>Este libro estudia la teoría de los fines de la ley islámica (<em>maqasid al-shari‘a</em>) según el imán Abu Ishaq al-Shatibi (m. 790 H / 1388), el jurista andalusí de Granada cuya obra <em>al-Muwafaqat</em> convirtió los fines en una disciplina propia.</p>\n<p>El autor examina cómo los dictámenes de la sharia se basan en la protección del bienestar humano en esta vida y en la otra, el lugar de los fines dentro de los fundamentos del derecho (<em>usul al-fiqh</em>) y su influencia en el razonamiento jurídico y el derecho aplicado.</p>\n<p>Se han hecho pequeñas correcciones al texto árabe original.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Primera edición publicada en 1427 H / 2006 por la imprenta Basyouni, Sidón, Líbano.</p>",
+      "labels": {
+        "aboutBook": "Sobre el libro",
+        "aboutAuthor": "Sobre el autor",
+        "disclaimer": "Las traducciones fueron realizadas por OpenAI y pueden contener errores. El texto árabe original es el que prevalece.",
+        "continue": "Seguir leyendo desde la página {page}"
+      }
+    },
+    "ur": {
+      "dir": "rtl",
+      "title": "امام شاطبی کے ہاں مقاصد",
+      "subtitle": "اصول اور فقہ کا ایک مطالعہ",
+      "aboutBook": "<p>یہ کتاب اندلس کے شہر غرناطہ کے فقیہ امام ابو اسحاق شاطبی (متوفی 790ھ / 1388ء) کے ہاں مقاصدِ شریعت (<em>مقاصد الشریعہ</em>) کے نظریے کا مطالعہ ہے، جن کی کتاب <em>الموافقات</em> نے مقاصد کو ایک مستقل علم بنا دیا۔</p>\n<p>مصنف اس بات کا جائزہ لیتے ہیں کہ شریعت کے احکام کس طرح دنیا اور آخرت میں بندوں کی مصلحتوں کی رعایت پر قائم ہیں، اصولِ فقہ میں مقاصد کا کیا مقام ہے، اور اجتہاد اور عملی فقہ پر ان کا کیا اثر ہے۔</p>\n<p>اصل عربی متن میں معمولی ترمیمات کی گئی ہیں۔</p>",
+      "aboutAuthor": "<p>محمود عبد الہادی فاعور۔ پہلا ایڈیشن 1427ھ / 2006ء، مطبعہ بسیونی، صیدا، لبنان۔</p>",
+      "labels": {
+        "aboutBook": "کتاب کے بارے میں",
+        "aboutAuthor": "مصنف کے بارے میں",
+        "disclaimer": "تراجم OpenAI نے تیار کیے ہیں اور ان میں غلطیاں ہو سکتی ہیں۔ اصل عربی متن ہی معتبر ہے۔",
+        "continue": "صفحہ {page} سے پڑھنا جاری رکھیں"
+      }
+    },
+    "tr": {
+      "dir": "ltr",
+      "title": "İmam Şâtıbî Nezdinde Makāsıd",
+      "subtitle": "Usûl ve fıkıh üzerine bir inceleme",
+      "aboutBook": "<p>Bu kitap, Endülüslü Gırnatalı fakih İmam Ebû İshâk eş-Şâtıbî’nin (ö. 790 / 1388) şeriatın maksatları (<em>makāsıdü’ş-şerîa</em>) nazariyesini inceler; onun <em>el-Muvâfakāt</em>’ı makāsıdı başlı başına bir ilim hâline getirmiştir.</p>\n<p>Yazar, şeriatın hükümlerinin insanların dünya ve ahiretteki maslahatlarını gözetmeye nasıl dayandığını, makāsıdın fıkıh usulündeki (<em>usûlü’l-fıkh</em>) yerini ve ictihad ile uygulamalı fıkıh üzerindeki etkisini inceler.</p>\n<p>Arapça asıl metinde küçük düzeltmeler yapılmıştır.</p>",
+      "aboutAuthor": "<p>Mahmûd Abdülhâdî Fâûr. İlk baskı 1427 / 2006, Basyûnî Matbaası, Sayda, Lübnan.</p>",
+      "labels": {
+        "aboutBook": "Kitap hakkında",
+        "aboutAuthor": "Yazar hakkında",
+        "disclaimer": "Çeviriler OpenAI tarafından yapılmıştır ve hatalar içerebilir. Esas olan Arapça asıl metindir.",
+        "continue": "{page}. sayfadan okumaya devam et"
+      }
+    },
+    "sw": {
+      "dir": "ltr",
+      "title": "Maqasidi kwa Imam Shatibi",
+      "subtitle": "Utafiti wa Usul na Fiqhi",
+      "aboutBook": "<p>Kitabu hiki kinachunguza nadharia ya makusudio ya Sharia (<em>maqasid al-shari‘a</em>) kwa Imam Abu Ishaq al-Shatibi (afariki 790 H / 1388), mwanachuoni wa fiqhi wa Andalusia kutoka Granada ambaye kitabu chake <em>al-Muwafaqat</em> kiliyafanya makusudio kuwa taaluma inayojitegemea.</p>\n<p>Mwandishi anachunguza jinsi hukumu za Sharia zinavyojengwa juu ya kulinda maslahi ya wanadamu duniani na akhera, nafasi ya makusudio katika misingi ya fiqhi (<em>usul al-fiqh</em>), na athari yake katika ijtihadi na fiqhi inayotekelezwa.</p>\n<p>Marekebisho madogo yamefanywa katika maandishi asilia ya Kiarabu.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Toleo la kwanza lilichapishwa mwaka 1427 H / 2006 na Mtambo wa Uchapishaji wa Basyouni, Sidon, Lebanon.</p>",
+      "labels": {
+        "aboutBook": "Kuhusu kitabu",
+        "aboutAuthor": "Kuhusu mwandishi",
+        "disclaimer": "Tafsiri zimetengenezwa na OpenAI na huenda zikawa na makosa. Maandishi asilia ya Kiarabu ndiyo yanayotegemewa.",
+        "continue": "Endelea kusoma kuanzia ukurasa {page}"
+      }
+    },
+    "id": {
+      "dir": "ltr",
+      "title": "Maqashid Menurut Imam Asy-Syathibi",
+      "subtitle": "Kajian Ushul dan Fikih",
+      "aboutBook": "<p>Buku ini mengkaji teori maqashid syariah (<em>maqashid asy-syari‘ah</em>) menurut Imam Abu Ishaq Asy-Syathibi (w. 790 H / 1388 M), fakih Andalusia dari Granada yang melalui <em>al-Muwafaqat</em> menjadikan maqashid sebagai disiplin ilmu tersendiri.</p>\n<p>Penulis mengkaji bagaimana hukum-hukum syariat didasarkan pada pemeliharaan kemaslahatan manusia di dunia dan akhirat, kedudukan maqashid dalam ushul fikih (<em>ushul al-fiqh</em>), serta pengaruhnya terhadap ijtihad dan fikih terapan.</p>\n<p>Teks Arab aslinya telah sedikit disunting.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Cetakan pertama tahun 1427 H / 2006 M oleh Percetakan Basyouni, Saida, Lebanon.</p>",
+      "labels": {
+        "aboutBook": "Tentang buku",
+        "aboutAuthor": "Tentang penulis",
+        "disclaimer": "Terjemahan dibuat oleh OpenAI dan mungkin mengandung kesalahan. Teks Arab aslinya yang menjadi acuan.",
+        "continue": "Lanjutkan membaca dari halaman {page}"
+      }
+    },
+    "ja": {
+      "dir": "ltr",
+      "title": "イマーム・シャーティビーにおける諸目的",
+      "subtitle": "法源学と法学の研究",
+      "aboutBook": "<p>本書は、アンダルスのグラナダの法学者イマーム・アブー・イスハーク・シャーティビー（ヒジュラ暦790年／西暦1388年没）におけるシャリーアの諸目的（<em>マカースィド・アッ＝シャリーア</em>）の理論を考察する。彼の<em>『アル＝ムワーファカート』</em>は、マカースィドを独立した学問分野として確立した。</p>\n<p>著者は、シャリーアの諸規定が現世と来世における人々の利益の保護にいかに基づいているか、法源学（<em>ウスール・アル＝フィクフ</em>）における諸目的の位置、そして法的推論と応用法学への影響を論じる。</p>\n<p>アラビア語原文には軽微な修正が加えられている。</p>",
+      "aboutAuthor": "<p>マフムード・アブドゥルハーディー・ファーウール。初版はヒジュラ暦1427年／西暦2006年、バスユーニー印刷所（レバノン、サイダー）刊。</p>",
+      "labels": {
+        "aboutBook": "本書について",
+        "aboutAuthor": "著者について",
+        "disclaimer": "翻訳はOpenAIによって作成されたもので、誤りを含む可能性があります。アラビア語の原文が正本です。",
+        "continue": "{page}ページから続きを読む"
+      }
+    },
+    "zh": {
+      "dir": "ltr",
+      "title": "伊玛目沙推比的宗旨论",
+      "subtitle": "法源学与教法学研究",
+      "aboutBook": "<p>本书探讨安达卢斯格拉纳达的教法学家伊玛目艾布·伊斯哈格·沙推比（卒于伊历790年／公元1388年）的教法宗旨（<em>maqasid al-shari‘a</em>）理论，他的<em>《协调集》（al-Muwafaqat）</em>使宗旨学成为一门独立的学科。</p>\n<p>作者研究教法律例如何建立在维护人们今世与后世利益的基础上，宗旨在法源学（<em>usul al-fiqh</em>）中的地位，以及它对教法创制和应用教法的影响。</p>\n<p>阿拉伯语原文经过了少量修订。</p>",
+      "aboutAuthor": "<p>马哈茂德·阿卜杜勒·哈迪·法乌尔。初版于伊历1427年／公元2006年由巴斯尤尼印刷厂（黎巴嫩赛达）出版。</p>",
+      "labels": {
+        "aboutBook": "关于本书",
+        "aboutAuthor": "关于作者",
+        "disclaimer": "译文由OpenAI生成，可能存在错误。以阿拉伯语原文为准。",
+        "continue": "从第{page}页继续阅读"
+      }
+    },
+    "ru": {
+      "dir": "ltr",
+      "title": "Цели у имама аш-Шатиби",
+      "subtitle": "Исследование по основам права и фикху",
+      "aboutBook": "<p>Эта книга исследует теорию целей шариата (<em>макасид аш-шари‘а</em>) у имама Абу Исхака аш-Шатиби (ум. 790 г. х. / 1388 г.), андалусского правоведа из Гранады, чей труд <em>аль-Муафакат</em> сделал цели шариата самостоятельной дисциплиной.</p>\n<p>Автор рассматривает, как установления шариата основаны на соблюдении блага людей в этой жизни и в будущей, место целей в основах фикха (<em>усуль аль-фикх</em>) и их влияние на иджтихад и прикладное право.</p>\n<p>В исходный арабский текст внесены незначительные правки.</p>",
+      "aboutAuthor": "<p>Махмуд Абдул-Хади Фаур. Первое издание: 1427 г. х. / 2006 г., типография Басьюни, Сайда, Ливан.</p>",
+      "labels": {
+        "aboutBook": "О книге",
+        "aboutAuthor": "Об авторе",
+        "disclaimer": "Переводы выполнены OpenAI и могут содержать ошибки. Достоверным является оригинальный арабский текст.",
+        "continue": "Продолжить чтение со страницы {page}"
+      }
+    },
+    "bn": {
+      "dir": "ltr",
+      "title": "ইমাম শাতিবীর নিকট মাকাসিদ",
+      "subtitle": "উসুল ও ফিকহের একটি অধ্যয়ন",
+      "aboutBook": "<p>এই বইটি আন্দালুসের গ্রানাডার ফকিহ ইমাম আবু ইসহাক শাতিবী (মৃ. ৭৯০ হি. / ১৩৮৮ খ্রি.)-এর মাকাসিদুশ শরিয়া (<em>শরিয়তের উদ্দেশ্যসমূহ</em>) তত্ত্ব নিয়ে আলোচনা করে, যাঁর <em>আল-মুওয়াফাকাত</em> মাকাসিদকে একটি স্বতন্ত্র শাস্ত্রে পরিণত করেছে।</p>\n<p>লেখক দেখিয়েছেন কীভাবে শরিয়তের বিধানসমূহ দুনিয়া ও আখিরাতে মানুষের কল্যাণ রক্ষার ওপর প্রতিষ্ঠিত, উসুলুল ফিকহে (<em>উসুল আল-ফিকহ</em>) মাকাসিদের স্থান কী, এবং ইজতিহাদ ও প্রায়োগিক ফিকহে এর প্রভাব কী।</p>\n<p>মূল আরবি পাঠে সামান্য সম্পাদনা করা হয়েছে।</p>",
+      "aboutAuthor": "<p>মাহমুদ আবদুল হাদি ফাউর। প্রথম সংস্করণ ১৪২৭ হি. / ২০০৬ খ্রি., বাসয়ুনি প্রেস, সাইদা, লেবানন।</p>",
+      "labels": {
+        "aboutBook": "বই সম্পর্কে",
+        "aboutAuthor": "লেখক সম্পর্কে",
+        "disclaimer": "অনুবাদগুলো OpenAI তৈরি করেছে এবং এতে ভুল থাকতে পারে। মূল আরবি পাঠই প্রামাণ্য।",
+        "continue": "পৃষ্ঠা {page} থেকে পড়া চালিয়ে যান"
+      }
+    },
+    "pt": {
+      "dir": "ltr",
+      "title": "Os objetivos na perspectiva do imame al-Shatibi",
+      "subtitle": "Um estudo de fundamentos do direito e jurisprudência",
+      "aboutBook": "<p>Este livro estuda a teoria dos objetivos da Lei islâmica (<em>maqasid al-shari‘a</em>) segundo o imame Abu Ishaq al-Shatibi (m. 790 H / 1388), o jurista andaluz de Granada cuja obra <em>al-Muwafaqat</em> fez dos objetivos uma disciplina própria.</p>\n<p>O autor examina como as normas da Lei assentam na proteção do bem-estar humano nesta vida e na outra, o lugar dos objetivos nos fundamentos do direito (<em>usul al-fiqh</em>) e a sua influência no raciocínio jurídico e no direito aplicado.</p>\n<p>Foram feitas pequenas correções ao texto árabe original.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Primeira edição publicada em 1427 H / 2006 pela tipografia Basyouni, Sídon, Líbano.</p>",
+      "labels": {
+        "aboutBook": "Sobre o livro",
+        "aboutAuthor": "Sobre o autor",
+        "disclaimer": "As traduções foram feitas pela OpenAI e podem conter erros. O texto árabe original é o que prevalece.",
+        "continue": "Continuar a ler a partir da página {page}"
+      }
+    },
+    "hi": {
+      "dir": "ltr",
+      "title": "इमाम शातिबी के यहाँ मक़ासिद",
+      "subtitle": "उसूल और फ़िक़्ह का एक अध्ययन",
+      "aboutBook": "<p>यह पुस्तक अंदलुस के ग़रनाता के फ़क़ीह इमाम अबू इसहाक़ शातिबी (मृ. 790 हि. / 1388 ई.) के यहाँ मक़ासिद-ए-शरीअत (<em>शरीअत के उद्देश्य</em>) के सिद्धांत का अध्ययन करती है, जिनकी कृति <em>अल-मुवाफ़क़ात</em> ने मक़ासिद को एक स्वतंत्र विद्या बना दिया।</p>\n<p>लेखक इस बात की पड़ताल करते हैं कि शरीअत के अहकाम किस प्रकार दुनिया और आख़िरत में मनुष्यों के हितों की रक्षा पर आधारित हैं, उसूल-ए-फ़िक़्ह (<em>उसूल अल-फ़िक़्ह</em>) में मक़ासिद का क्या स्थान है, और इज्तिहाद तथा व्यावहारिक फ़िक़्ह पर उनका क्या प्रभाव है।</p>\n<p>मूल अरबी पाठ में मामूली संशोधन किए गए हैं।</p>",
+      "aboutAuthor": "<p>महमूद अब्दुल हादी फ़ाऊर। पहला संस्करण 1427 हि. / 2006 ई., बस्यूनी प्रेस, सैदा, लेबनान।</p>",
+      "labels": {
+        "aboutBook": "पुस्तक के बारे में",
+        "aboutAuthor": "लेखक के बारे में",
+        "disclaimer": "अनुवाद OpenAI द्वारा तैयार किए गए हैं और इनमें त्रुटियाँ हो सकती हैं। मूल अरबी पाठ ही प्रामाणिक है।",
+        "continue": "पृष्ठ {page} से पढ़ना जारी रखें"
+      }
+    },
+    "de": {
+      "dir": "ltr",
+      "title": "Die Ziele bei Imam al-Shatibi",
+      "subtitle": "Eine Studie zu Rechtsmethodik und Fiqh",
+      "aboutBook": "<p>Dieses Buch untersucht die Lehre von den Zielen der Scharia (<em>maqasid al-shari‘a</em>) bei Imam Abu Ishaq al-Shatibi (gest. 790 H / 1388), dem andalusischen Rechtsgelehrten aus Granada, dessen <em>al-Muwafaqat</em> die Ziele zu einer eigenständigen Disziplin machte.</p>\n<p>Der Verfasser untersucht, wie die Bestimmungen der Scharia auf der Wahrung des menschlichen Wohls im Diesseits und im Jenseits beruhen, welchen Platz die Ziele in der Rechtsmethodik (<em>usul al-fiqh</em>) einnehmen und wie sie sich auf die Rechtsfindung und das angewandte Recht auswirken.</p>\n<p>Am arabischen Originaltext wurden kleine Korrekturen vorgenommen.</p>",
+      "aboutAuthor": "<p>Mahmoud Abdul Hadi Faour. Erstausgabe 1427 H / 2006, Druckerei Basyouni, Sidon, Libanon.</p>",
+      "labels": {
+        "aboutBook": "Über das Buch",
+        "aboutAuthor": "Über den Verfasser",
+        "disclaimer": "Die Übersetzungen wurden von OpenAI erstellt und können Fehler enthalten. Maßgeblich ist der arabische Originaltext.",
+        "continue": "Weiterlesen ab Seite {page}"
+      }
+    }
+  },
   "feedback": {
     "form": "https://docs.google.com/forms/d/e/1FAIpQLSff-a0SHkwz3jpEkg0emW7-hK9oI0TMBmrBHRnermrLYWdu7g/viewform",
     "urlField": "entry.1782009901"
