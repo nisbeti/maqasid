@@ -1,9 +1,9 @@
 daño sea intencionado por un sujeto obligado concreto, pues el jurista no puede conocerlo ni emitir un juicio basándose en ello. Exigir que el acto conduzca al daño con frecuencia, y no excepcionalmente, se basa en que el juicio depende de lo predominante, no de lo excepcional; del mismo modo, se considera la intención que es principal y predominante en la sociedad.
-Si el acto conduce a menudo a lo ilícito, puede ser predominante, o bien frecuente sin ser predominante ni excepcional. Al-Shatibi incluye este último caso entre los predominantes, y lo prohíbe en virtud de la regla de bloquear los medios que conducen a lo ilícito, siempre que se cumplan los dos primeros criterios(١).
+Si el acto conduce a menudo a lo ilícito, puede ser predominante, o bien frecuente sin ser predominante ni excepcional. Al-Shatibi incluye este último caso entre los predominantes, y lo prohíbe en virtud de la regla de bloquear los medios que conducen a lo ilícito, siempre que se cumplan los dos primeros criterios(1).
 Al-Shatibi expone este requisito en más de un pasaje de su libro; el más claro es el que aparece en su análisis detallado de la regla de eliminar el daño. A continuación se explica cómo aplica al-Shatibi la regla de eliminar el daño, dada su interrelación con la regla de bloquear los medios que conducen a lo ilícito.
 La regla de eliminar el daño:
 Dado que esta regla da lugar a numerosas derivaciones y a un análisis pormenorizado, se emplearán un esquema y números para señalar los distintos casos en que se aplica y mostrar en cuáles interviene el bloqueo de los medios que conducen a lo ilícito.
-Al-Shatibi dice, al tratar la quinta cuestión de los propósitos del sujeto obligado en el cumplimiento de sus obligaciones(٢):
+Al-Shatibi dice, al tratar la quinta cuestión de los propósitos del sujeto obligado en el cumplimiento de sus obligaciones(2):
 «Procurar un beneficio o evitar un daño, cuando está permitido, se divide en dos tipos:
 ١. El primero: que no implique causar daño a otro.
 El segundo: que implique causarlo; y este segundo tipo se divide en dos:
@@ -22,5 +22,5 @@ El segundo: que no sufra perjuicio por ello. Este caso tiene tres tipos:
 ٥. El primero: que el acto conduzca con certeza al daño, es decir, con certeza según lo habitual, como cavar
 un pozo detrás de la puerta de una casa, en la oscuridad, de modo que quien entre caiga inevitablemente en él, y casos semejantes.
 __________
-(١) Este criterio quedará claro al explicar la regla de eliminar el daño.
-(٢) Al-Shatibi, al-Muwafaqat, 2 / 241.
+(1) Este criterio quedará claro al explicar la regla de eliminar el daño.
+(2) Al-Shatibi, al-Muwafaqat, 2 / 241.
