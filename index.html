@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=bed5922409">
+<link rel="stylesheet" href="assets/style.css?v=7357528702">
 <script data-goatcounter="https://bahith.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -44,21 +44,26 @@
   </header>
 
   <div class="actions">
-    <a class="btn btn-primary" href="reader.html#ar/1" lang="ar" dir="rtl">ابدأ القراءة بالعربية</a>
-    <a class="btn btn-primary" href="reader.html#en/1" lang="en" dir="ltr">English</a>
-    <a class="btn" href="reader.html#fr/1" lang="fr" dir="ltr">Français</a>
-    <a class="btn" href="reader.html#es/1" lang="es" dir="ltr">Español</a>
-    <a class="btn" href="reader.html#ur/1" lang="ur" dir="rtl">اردو</a>
-    <a class="btn" href="reader.html#tr/1" lang="tr" dir="ltr">Türkçe</a>
-    <a class="btn" href="reader.html#sw/1" lang="sw" dir="ltr">Kiswahili</a>
-    <a class="btn" href="reader.html#id/1" lang="id" dir="ltr">Bahasa Indonesia</a>
-    <a class="btn" href="reader.html#ja/1" lang="ja" dir="ltr">日本語</a>
-    <a class="btn" href="reader.html#zh/1" lang="zh" dir="ltr">中文</a>
-    <a class="btn" href="reader.html#ru/1" lang="ru" dir="ltr">Русский</a>
-    <a class="btn" href="reader.html#bn/1" lang="bn" dir="ltr">বাংলা</a>
-    <a class="btn" href="reader.html#pt/1" lang="pt" dir="ltr">Português</a>
-    <a class="btn" href="reader.html#hi/1" lang="hi" dir="ltr">हिन्दी</a>
-    <a class="btn" href="reader.html#de/1" lang="de" dir="ltr">Deutsch</a>
+    <a class="btn btn-primary" href="reader.html#ar/1" lang="ar">ابدأ القراءة بالعربية</a>
+    <div class="read-in">
+      <select id="read-lang" class="btn" aria-label="Language">
+      <option value="en" lang="en" dir="ltr" data-label="Start reading" selected>English</option>
+      <option value="fr" lang="fr" dir="ltr" data-label="Commencer la lecture">Français</option>
+      <option value="es" lang="es" dir="ltr" data-label="Empezar a leer">Español</option>
+      <option value="ur" lang="ur" dir="rtl" data-label="پڑھنا شروع کریں">اردو</option>
+      <option value="tr" lang="tr" dir="ltr" data-label="Okumaya başla">Türkçe</option>
+      <option value="sw" lang="sw" dir="ltr" data-label="Anza kusoma">Kiswahili</option>
+      <option value="id" lang="id" dir="ltr" data-label="Mulai membaca">Bahasa Indonesia</option>
+      <option value="ja" lang="ja" dir="ltr" data-label="読み始める">日本語</option>
+      <option value="zh" lang="zh" dir="ltr" data-label="开始阅读">中文</option>
+      <option value="ru" lang="ru" dir="ltr" data-label="Начать чтение">Русский</option>
+      <option value="bn" lang="bn" dir="ltr" data-label="পড়া শুরু করুন">বাংলা</option>
+      <option value="pt" lang="pt" dir="ltr" data-label="Começar a ler">Português</option>
+      <option value="hi" lang="hi" dir="ltr" data-label="पढ़ना शुरू करें">हिन्दी</option>
+      <option value="de" lang="de" dir="ltr" data-label="Lesen beginnen">Deutsch</option>
+      </select>
+      <a id="read-link" class="btn btn-primary" href="reader.html#en/1" lang="en" dir="ltr">Start reading</a>
+    </div>
   </div>
 
   <div id="continue" class="continue" hidden>
@@ -123,12 +128,31 @@
   </footer>
 </div>
 
-<script src="assets/book.js?v=bed5922409"></script>
-<script src="assets/common.js?v=bed5922409"></script>
+<script src="assets/book.js?v=7357528702"></script>
+<script src="assets/common.js?v=7357528702"></script>
 <script>
   Site.bindThemeToggle(document.getElementById('theme-toggle'));
 
   const saved = Site.load();
+
+  // The language menu: the reader's last translation, else the browser's language, else what the page chose.
+  const readLang = document.getElementById('read-lang');
+  if (readLang) {
+    const readLink = document.getElementById('read-link');
+    const codes = [...readLang.options].map((option) => option.value);
+    const browser = (navigator.languages || [navigator.language]).map((code) => String(code).slice(0, 2).toLowerCase());
+    const pick = [saved.lang, ...browser].find((code) => codes.includes(code));
+    const show = () => {
+      const option = readLang.selectedOptions[0];
+      readLink.href = `reader.html#${option.value}/1`;
+      readLink.lang = option.value;
+      readLink.dir = option.dir;
+      readLink.textContent = option.dataset.label;
+    };
+    if (pick) readLang.value = pick;
+    show();
+    readLang.addEventListener('change', show);
+  }
   if (saved.page && saved.lang) {
     const link = document.getElementById('continue-link');
     const isAr = saved.lang === 'ar';
