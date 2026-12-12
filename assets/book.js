@@ -106,7 +106,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "About the book",
         "aboutAuthor": "About the author",
-        "disclaimer": "The translations were produced by OpenAI and may contain errors. The original Arabic text is authoritative.",
+        "disclaimer": "Machine-generated translations of the original Arabic may contain errors.",
         "continue": "Continue reading from page {page}"
       }
     },
@@ -119,7 +119,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "À propos du livre",
         "aboutAuthor": "À propos de l’auteur",
-        "disclaimer": "Les traductions ont été produites par OpenAI et peuvent contenir des erreurs. Le texte arabe original fait foi.",
+        "disclaimer": "Les traductions automatiques de l'arabe original peuvent contenir des erreurs.",
         "continue": "Reprendre la lecture à la page {page}"
       }
     },
@@ -132,7 +132,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Sobre el libro",
         "aboutAuthor": "Sobre el autor",
-        "disclaimer": "Las traducciones fueron realizadas por OpenAI y pueden contener errores. El texto árabe original es el que prevalece.",
+        "disclaimer": "Las traducciones automáticas del árabe original pueden contener errores.",
         "continue": "Seguir leyendo desde la página {page}"
       }
     },
@@ -145,7 +145,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "کتاب کے بارے میں",
         "aboutAuthor": "مصنف کے بارے میں",
-        "disclaimer": "تراجم OpenAI نے تیار کیے ہیں اور ان میں غلطیاں ہو سکتی ہیں۔ اصل عربی متن ہی معتبر ہے۔",
+        "disclaimer": "اصل عربی سے مشینی تراجم میں غلطیاں ہو سکتی ہیں۔",
         "continue": "صفحہ {page} سے پڑھنا جاری رکھیں"
       }
     },
@@ -158,7 +158,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Kitap hakkında",
         "aboutAuthor": "Yazar hakkında",
-        "disclaimer": "Çeviriler OpenAI tarafından yapılmıştır ve hatalar içerebilir. Esas olan Arapça asıl metindir.",
+        "disclaimer": "Arapça asıl metinden yapılan makine çevirileri hata içerebilir.",
         "continue": "{page}. sayfadan okumaya devam et"
       }
     },
@@ -171,7 +171,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Kuhusu kitabu",
         "aboutAuthor": "Kuhusu mwandishi",
-        "disclaimer": "Tafsiri zimetengenezwa na OpenAI na huenda zikawa na makosa. Maandishi asilia ya Kiarabu ndiyo yanayotegemewa.",
+        "disclaimer": "Tafsiri za mashine kutoka Kiarabu asilia huenda zikawa na makosa.",
         "continue": "Endelea kusoma kuanzia ukurasa {page}"
       }
     },
@@ -184,7 +184,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Tentang buku",
         "aboutAuthor": "Tentang penulis",
-        "disclaimer": "Terjemahan dibuat oleh OpenAI dan mungkin mengandung kesalahan. Teks Arab aslinya yang menjadi acuan.",
+        "disclaimer": "Terjemahan mesin dari teks Arab aslinya mungkin mengandung kesalahan.",
         "continue": "Lanjutkan membaca dari halaman {page}"
       }
     },
@@ -197,7 +197,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "本書について",
         "aboutAuthor": "著者について",
-        "disclaimer": "翻訳はOpenAIによって作成されたもので、誤りを含む可能性があります。アラビア語の原文が正本です。",
+        "disclaimer": "アラビア語の原文からの機械翻訳には、誤りが含まれる可能性があります。",
         "continue": "{page}ページから続きを読む"
       }
     },
@@ -210,7 +210,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "关于本书",
         "aboutAuthor": "关于作者",
-        "disclaimer": "译文由OpenAI生成，可能存在错误。以阿拉伯语原文为准。",
+        "disclaimer": "由阿拉伯语原文机器生成的译文可能有误。",
         "continue": "从第{page}页继续阅读"
       }
     },
@@ -223,7 +223,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "О книге",
         "aboutAuthor": "Об авторе",
-        "disclaimer": "Переводы выполнены OpenAI и могут содержать ошибки. Достоверным является оригинальный арабский текст.",
+        "disclaimer": "Машинные переводы с арабского оригинала могут содержать ошибки.",
         "continue": "Продолжить чтение со страницы {page}"
       }
     },
@@ -236,7 +236,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "বই সম্পর্কে",
         "aboutAuthor": "লেখক সম্পর্কে",
-        "disclaimer": "অনুবাদগুলো OpenAI তৈরি করেছে এবং এতে ভুল থাকতে পারে। মূল আরবি পাঠই প্রামাণ্য।",
+        "disclaimer": "মূল আরবি থেকে যন্ত্রে তৈরি অনুবাদে ভুল থাকতে পারে।",
         "continue": "পৃষ্ঠা {page} থেকে পড়া চালিয়ে যান"
       }
     },
@@ -249,7 +249,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Sobre o livro",
         "aboutAuthor": "Sobre o autor",
-        "disclaimer": "As traduções foram feitas pela OpenAI e podem conter erros. O texto árabe original é o que prevalece.",
+        "disclaimer": "As traduções automáticas do árabe original podem conter erros.",
         "continue": "Continuar a ler a partir da página {page}"
       }
     },
@@ -262,7 +262,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "पुस्तक के बारे में",
         "aboutAuthor": "लेखक के बारे में",
-        "disclaimer": "अनुवाद OpenAI द्वारा तैयार किए गए हैं और इनमें त्रुटियाँ हो सकती हैं। मूल अरबी पाठ ही प्रामाणिक है।",
+        "disclaimer": "मूल अरबी से मशीन द्वारा किए गए अनुवादों में त्रुटियाँ हो सकती हैं।",
         "continue": "पृष्ठ {page} से पढ़ना जारी रखें"
       }
     },
@@ -275,7 +275,7 @@ window.BOOK = {
       "labels": {
         "aboutBook": "Über das Buch",
         "aboutAuthor": "Über den Verfasser",
-        "disclaimer": "Die Übersetzungen wurden von OpenAI erstellt und können Fehler enthalten. Maßgeblich ist der arabische Originaltext.",
+        "disclaimer": "Maschinelle Übersetzungen des arabischen Originals können Fehler enthalten.",
         "continue": "Weiterlesen ab Seite {page}"
       }
     }
