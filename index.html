@@ -160,6 +160,22 @@
     }
   }
 
+  // "Continue reading" at the page last read, in the language last read (Arabic or a translation).
+  function showContinue(state) {
+    if (!state.page || !state.lang) return;
+    const link = document.getElementById('continue-link');
+    const isAr = state.lang === 'ar';
+    link.href = `reader.html#${state.lang}/${state.page}`;
+    link.lang = isAr ? 'ar' : 'en';
+    link.dir = isAr ? 'rtl' : 'ltr';
+    const label = home[state.lang] && home[state.lang].labels.continue;
+    link.textContent = isAr
+      ? `متابعة القراءة من صفحة ${state.page}`
+      : (label ? label.replace('{page}', state.page) : `Continue reading from page ${state.page}`);
+    if (!isAr && home[state.lang]) setLang(link, state.lang);
+    document.getElementById('continue').hidden = false;
+  }
+
   // The language menu: the reader's last translation, else the browser's language, else what the page chose.
   const readLang = document.getElementById('read-lang');
   if (readLang) {
@@ -177,21 +193,14 @@
     };
     if (pick) readLang.value = pick;
     show();
-    readLang.addEventListener('change', show);
+    // A language chosen here is the reader's language from now on: saved, and "Continue reading" goes on in it,
+    // at the same page (every language has the Arabic's pages).
+    readLang.addEventListener('change', () => {
+      show();
+      showContinue(Site.save({ lang: readLang.value }));
+    });
   }
-  if (saved.page && saved.lang) {
-    const link = document.getElementById('continue-link');
-    const isAr = saved.lang === 'ar';
-    link.href = `reader.html#${saved.lang}/${saved.page}`;
-    link.lang = isAr ? 'ar' : 'en';
-    link.dir = isAr ? 'rtl' : 'ltr';
-    const label = home[saved.lang] && home[saved.lang].labels.continue;
-    link.textContent = isAr
-      ? `متابعة القراءة من صفحة ${saved.page}`
-      : (label ? label.replace('{page}', saved.page) : `Continue reading from page ${saved.page}`);
-    if (!isAr && home[saved.lang]) setLang(link, saved.lang);
-    document.getElementById('continue').hidden = false;
-  }
+  showContinue(saved);
 </script>
 </body>
 </html>
